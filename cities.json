@@ -1,0 +1,22 @@
+{
+  "cities": [
+    {
+      "name": "Seattle",
+      "temperature": [58, 15],
+      "condition": "Rainy",
+      "feelsLike": 55
+    },
+    {
+      "name": "Boise",
+      "temperature": [72, 22],
+      "condition": "Sunny",
+      "feelsLike": 74
+    },
+    {
+      "name": "Salt Lake City",
+      "temperature": [68, 20],
+      "condition": "Cloudy",
+      "feelsLike": 67
+    }
+  ]
+}
