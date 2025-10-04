@@ -1,3 +1,5 @@
+const API_KEY = 'your_api_key_here'; // Replace with your actual API key
+
 interface CityData {
     location: { 
         name: string;
@@ -39,7 +41,7 @@ async function getCityWeather(cityName: string): Promise<City | undefined> {
         return cache[cityName];
     }
 
-    const res = await fetch(`http://api.weatherapi.com/v1/current.json?key=521fd80285a94d649b9165102252709&q=${cityName}&aqi=no`);
+    const res = await fetch(`http://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=${cityName}&aqi=no`);
     const data: CityData = (await res.json());
 
     
